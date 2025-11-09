@@ -1,22 +1,16 @@
 package com.aaars.b.Fragments;
 
-import android.app.AlarmManager;
-import android.app.PendingIntent;
-import android.app.TimePickerDialog;
 import android.content.Intent;
-import android.icu.util.Calendar;
-import android.os.Build;
 import android.os.Bundle;
-import android.support.v4.app.DialogFragment;
-import android.support.v4.app.Fragment;
-import android.telecom.Call;
+import androidx.fragment.app.DialogFragment;
+import androidx.fragment.app.Fragment;
+
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
-import android.widget.EditText;
 import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.TimePicker;
@@ -25,18 +19,12 @@ import android.widget.Toast;
 import com.aaars.b.Module;
 import com.aaars.b.ModuleDesign;
 import com.aaars.b.R;
-import com.aaars.b.Root;
 import com.aaars.b.Splash;
-import com.aaars.b.TriggerReceiver;
-import com.aaars.b.Triggers;
 import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
-
-import static android.content.Context.ALARM_SERVICE;
-import static android.support.v4.content.ContextCompat.getSystemService;
 
 
 public class WiFiTimer extends Fragment {

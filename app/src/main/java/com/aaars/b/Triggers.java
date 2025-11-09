@@ -11,8 +11,6 @@ import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 
-import java.io.IOException;
-import java.util.ArrayList;
 import java.util.Calendar;
 import android.location.Location;
 import android.location.LocationListener;
@@ -21,9 +19,9 @@ import android.net.wifi.WifiManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
-import android.support.v4.app.NotificationCompat;
-import android.support.v4.app.NotificationManagerCompat;
-import android.support.v4.content.ContextCompat;
+import androidx.core.app.NotificationCompat;
+import androidx.core.app.NotificationManagerCompat;
+import androidx.core.content.ContextCompat;
 import android.telephony.SmsManager;
 import android.widget.Toast;
 
@@ -35,12 +33,9 @@ import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
-import com.prof.rssparser.Article;
-import com.prof.rssparser.Parser;
 
 
 import java.util.HashMap;
-import java.util.Random;
 
 import static com.aaars.b.Root.USER_ID;
 
