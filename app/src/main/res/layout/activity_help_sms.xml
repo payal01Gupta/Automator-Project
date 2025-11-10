@@ -9,6 +9,10 @@
     tools:context=".HelpSMS"
     android:noHistory="true">
 
+    git config --global user.name "Payal Sharma"
+    git config --global user.email "payalsharma123@gmail.com"
+
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
