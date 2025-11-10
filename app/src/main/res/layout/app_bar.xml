@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".Root">
 
-    <android.support.design.widget.AppBarLayout
+    <androidx.design.widget.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:theme="@style/AppTheme.AppBarOverlay">
 
-        <android.support.v7.widget.Toolbar
+        <androidx.v7.widget.Toolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
@@ -25,9 +25,9 @@
                 android:paddingBottom="7dp"
                 android:layout_gravity="center"
                 android:src="@drawable/alpha"/>
-        </android.support.v7.widget.Toolbar>
+        </androidx.v7.widget.Toolbar>
 
-    </android.support.design.widget.AppBarLayout>
+    </androidx.design.widget.AppBarLayout>
 
     <FrameLayout
         android:id="@+id/frame"
@@ -36,7 +36,7 @@
         android:layout_alignParentStart="true"
         android:layout_alignParentTop="true"/>
 
-    <android.support.design.widget.BottomNavigationView
+    <androidx.design.widget.BottomNavigationView
         android:id="@+id/navigation"
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -51,4 +51,4 @@
         app:menu="@menu/navigation"
         android:layout_gravity="bottom"/>
 
-</android.support.design.widget.CoordinatorLayout>
+</androidx.design.widget.CoordinatorLayout>

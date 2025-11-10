@@ -7,8 +7,8 @@ import android.content.Intent;
 import android.icu.util.Calendar;
 import android.os.Build;
 import android.os.Bundle;
-import android.support.v4.app.DialogFragment;
-import android.support.v4.app.Fragment;
+
+import androidx.fragment.app.Fragment;
 import android.telecom.Call;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -36,7 +36,7 @@ import com.google.firebase.database.FirebaseDatabase;
 import com.google.firebase.database.ValueEventListener;
 
 import static android.content.Context.ALARM_SERVICE;
-import static android.support.v4.content.ContextCompat.getSystemService;
+
 
 
 public class WiFiTimer extends Fragment {
